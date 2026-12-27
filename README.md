@@ -51,7 +51,7 @@
 
 ## Overview
 
-LCE Emerald Launcher is the easiest way to play Minecraft Legacy Console Edition on PC. Install community builds, manage versions, customize skins, and launch instantly from one lightweight hub.
+this a fork of LCE Emerald Launcher for MacOS LCE Emerald Launcher is the easiest way to play Minecraft Legacy Console Edition on PC. Install community builds, manage versions, customize skins, and launch instantly from one lightweight hub.
 
 **Why Emerald?** Traditional launchers often rely on bloated frameworks, consuming excessive resources. Emerald is written in the C++ programming language, using only a **very low amount** of RAM (Sorry, Sam Altman.), leaving your PC's resources dedicated to the game itself. As well as the many features that enhances your experiences such as Skins, Capes, Workshop, LCEOnline, etc.
 
