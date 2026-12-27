@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> This project does **NOT** tolerate Generative AI usage in any of the code and/or assets.
+> This project does **NOT** tolerate Generative AI usage in any of the code and/or assets this Mac unofficial 0.2.0 temp port did **NOT** use any AI for ANY code do **NOT** use any AI for code (only help) if you wanna fork this.
 
 <div align="center">
   <img height="150" src="https://raw.githubusercontent.com/LCE-Hub/LCE-Emerald-Launcher/refs/heads/main/public/images/icon.png" alt="LCE Emerald Launcher Logo">
